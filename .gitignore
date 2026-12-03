@@ -1,0 +1,17 @@
+# Design docs (kept local)
+docs/
+
+# Sample and source result PDFs
+*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local config / secrets
+.env
+
+# OS
+.DS_Store
